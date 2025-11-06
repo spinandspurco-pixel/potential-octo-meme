@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <meta name="description" content="Spin & Spur Co. - Boutique pole studio with luxe-western aesthetic in Merricks North. Where Coyote Ugly meets the Wild West." />
+    <meta name="theme-color" content="#000000" />
+    
+    <!-- iOS Specific Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    
+    <!-- Prevent text size adjustment on mobile -->
+    <meta name="format-detection" content="telephone=no" />
+    
+    <!-- Performance Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <title>Spin & Spur Co. | Boutique Pole Studio</title>
+    
+    <style>
+      /* Critical CSS for preventing flash */
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #000000;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+      /* Prevent scrollbar shift */
+      html {
+        overflow-x: hidden;
+        scroll-behavior: smooth;
+      }
+      
+      /* Loading state */
+      #root {
+        min-height: 100vh;
+        min-height: 100svh;
+      }
+      
+      /* iOS specific fixes */
+      @supports (-webkit-touch-callout: none) {
+        #root {
+          min-height: -webkit-fill-available;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
